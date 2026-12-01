@@ -1,0 +1,27 @@
+{
+  "fonte": {
+    "edicao": 62,
+    "data_fonte": "2026-11-28",
+    "cabecalho_csv": 39,
+    "linhas_csv": 125855,
+    "campos_por_linha_csv": {
+      "40": 125855
+    },
+    "coluna_fundida": true,
+    "appids_comuns": 125855,
+    "appids_so_json": 26954,
+    "appids_so_csv": 0
+  },
+  "contagem": {
+    "lidos": 152809,
+    "sem_genero": 8436,
+    "menos_de_50": 96548,
+    "gratuito": 21304,
+    "sem_identificacao": 1,
+    "data_invalida_ou_futura": 1,
+    "retidos": 26519
+  },
+  "datas_so_mes": 0,
+  "jogos_com_tags": 26519,
+  "tempo_zero": 7147
+}
